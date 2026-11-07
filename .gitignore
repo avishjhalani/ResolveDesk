@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local runtime databases & uploads
+data/chroma_db/
+data/checkpoints.db*
+data/media/uploads/
+
+# Frontend
+frontend-ui/node_modules/
+frontend-ui/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db

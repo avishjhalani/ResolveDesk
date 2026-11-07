@@ -1,0 +1,25 @@
+# Agent Orchestration & LLM
+langgraph>=0.2.20
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-groq>=0.2.0
+langchain-community>=0.3.0
+
+# Database & Checkpointing
+chromadb>=0.5.0
+langgraph-checkpoint-sqlite>=2.0.0
+
+# AWS SDK & Cloud Tools
+boto3>=1.35.0
+
+# API & Frontend
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.8.0
+python-dotenv>=1.0.1
+
+# Image & Data Processing
+pillow>=10.4.0
+
+# Testing & Evals
+pytest>=8.3.0
