@@ -1,0 +1,272 @@
+[
+  {
+    "customer_id": "cust_safe_01",
+    "name": "Sarah Miller",
+    "email": "sarah.miller@example.com",
+    "account_age_days": 420,
+    "lifetime_spend": 1250.0,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_fraud_02",
+    "name": "David Chen",
+    "email": "quick_refunds99@tempmail.com",
+    "account_age_days": 4,
+    "lifetime_spend": 65.0,
+    "total_refund_count_90d": 3,
+    "risk_velocity_flag": true
+  },
+  {
+    "customer_id": "cust_vip_03",
+    "name": "Marcus Vance",
+    "email": "marcus.vance@enterprise.com",
+    "account_age_days": 850,
+    "lifetime_spend": 8400.0,
+    "total_refund_count_90d": 1,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_104",
+    "name": "Liam Brooks",
+    "email": "liam.brooks0@example.com",
+    "account_age_days": 4,
+    "lifetime_spend": 174.77,
+    "total_refund_count_90d": 2,
+    "risk_velocity_flag": true
+  },
+  {
+    "customer_id": "cust_105",
+    "name": "Emma Hayes",
+    "email": "emma.hayes1@example.com",
+    "account_age_days": 295,
+    "lifetime_spend": 1108.16,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_106",
+    "name": "Noah Kim",
+    "email": "noah.kim2@example.com",
+    "account_age_days": 149,
+    "lifetime_spend": 3881.53,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_107",
+    "name": "Olivia Rivera",
+    "email": "olivia.rivera3@example.com",
+    "account_age_days": 77,
+    "lifetime_spend": 826.23,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_108",
+    "name": "Ava Nguyen",
+    "email": "ava.nguyen4@example.com",
+    "account_age_days": 283,
+    "lifetime_spend": 3701.66,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_109",
+    "name": "Ethan Patel",
+    "email": "ethan.patel5@example.com",
+    "account_age_days": 778,
+    "lifetime_spend": 1605.71,
+    "total_refund_count_90d": 1,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_110",
+    "name": "Sophia Foster",
+    "email": "sophia.foster6@example.com",
+    "account_age_days": 648,
+    "lifetime_spend": 5228.0,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_111",
+    "name": "Mason Bennett",
+    "email": "mason.bennett7@example.com",
+    "account_age_days": 3,
+    "lifetime_spend": 167.17,
+    "total_refund_count_90d": 3,
+    "risk_velocity_flag": true
+  },
+  {
+    "customer_id": "cust_112",
+    "name": "Isabella Coleman",
+    "email": "isabella.coleman8@example.com",
+    "account_age_days": 393,
+    "lifetime_spend": 1206.2,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_113",
+    "name": "Lucas Morales",
+    "email": "lucas.morales9@example.com",
+    "account_age_days": 826,
+    "lifetime_spend": 878.59,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_114",
+    "name": "Mia Jenkins",
+    "email": "mia.jenkins10@example.com",
+    "account_age_days": 434,
+    "lifetime_spend": 2457.72,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_115",
+    "name": "Logan Reed",
+    "email": "logan.reed11@example.com",
+    "account_age_days": 397,
+    "lifetime_spend": 5213.84,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_116",
+    "name": "Amelia Price",
+    "email": "amelia.price12@example.com",
+    "account_age_days": 792,
+    "lifetime_spend": 3547.8,
+    "total_refund_count_90d": 1,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_117",
+    "name": "James Murphy",
+    "email": "james.murphy13@example.com",
+    "account_age_days": 432,
+    "lifetime_spend": 3645.05,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_118",
+    "name": "Harper Bailey",
+    "email": "harper.bailey14@example.com",
+    "account_age_days": 12,
+    "lifetime_spend": 146.04,
+    "total_refund_count_90d": 4,
+    "risk_velocity_flag": true
+  },
+  {
+    "customer_id": "cust_119",
+    "name": "Benjamin Cooper",
+    "email": "benjamin.cooper15@example.com",
+    "account_age_days": 766,
+    "lifetime_spend": 531.82,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_120",
+    "name": "Evelyn Richardson",
+    "email": "evelyn.richardson16@example.com",
+    "account_age_days": 278,
+    "lifetime_spend": 6309.11,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_121",
+    "name": "Elijah Cox",
+    "email": "elijah.cox17@example.com",
+    "account_age_days": 920,
+    "lifetime_spend": 5578.87,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_122",
+    "name": "Abigail Howard",
+    "email": "abigail.howard18@example.com",
+    "account_age_days": 434,
+    "lifetime_spend": 3038.47,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_123",
+    "name": "Daniel Ward",
+    "email": "daniel.ward19@example.com",
+    "account_age_days": 899,
+    "lifetime_spend": 1250.32,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_124",
+    "name": "Chloe Torres",
+    "email": "chloe.torres20@example.com",
+    "account_age_days": 408,
+    "lifetime_spend": 4371.58,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_125",
+    "name": "Henry Peterson",
+    "email": "henry.peterson21@example.com",
+    "account_age_days": 4,
+    "lifetime_spend": 138.47,
+    "total_refund_count_90d": 3,
+    "risk_velocity_flag": true
+  },
+  {
+    "customer_id": "cust_126",
+    "name": "Aria Gray",
+    "email": "aria.gray22@example.com",
+    "account_age_days": 295,
+    "lifetime_spend": 3092.9,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_127",
+    "name": "Sebastian Ramirez",
+    "email": "sebastian.ramirez23@example.com",
+    "account_age_days": 321,
+    "lifetime_spend": 4460.38,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_128",
+    "name": "Scarlett James",
+    "email": "scarlett.james24@example.com",
+    "account_age_days": 908,
+    "lifetime_spend": 1658.65,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_129",
+    "name": "Jack Watson",
+    "email": "jack.watson25@example.com",
+    "account_age_days": 77,
+    "lifetime_spend": 2717.16,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  },
+  {
+    "customer_id": "cust_130",
+    "name": "Grace Sanders",
+    "email": "grace.sanders26@example.com",
+    "account_age_days": 112,
+    "lifetime_spend": 5865.79,
+    "total_refund_count_90d": 0,
+    "risk_velocity_flag": false
+  }
+]
