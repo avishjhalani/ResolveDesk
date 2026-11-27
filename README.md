@@ -1,6 +1,11 @@
 # ResolveDesk
 
-AI-powered customer support and dispute resolution platform built with **LangGraph**, **FastAPI**, **Groq**, **ChromaDB**, **AWS S3**, and **React / TypeScript**.
+**Live Demo:** https://resolvedesk-exmk.onrender.com/ *(hosted on Render free tier — allow ~30–50s for cold wake-up on first visit)*
+
+AI-powered customer support and dispute resolution platform built with **LangGraph**, **FastAPI**, **Groq**, **Gemini Vision**, **ChromaDB**, **AWS S3**, and **React / TypeScript**.
+
+![ResolveDesk HITL Review](docs/screenshots/hitl_review.jpg)
+![ResolveDesk Resolved Replacement](docs/screenshots/resolved_replacement.jpg)
 
 ResolveDesk handles both general company/policy Q&A and full order-dispute triage (defect evidence inspection, policy RAG, risk scoring, automated refunds under $50, and Human-in-the-Loop supervisor escalation) through a dual-view Customer Chat & Support Supervisor Console.
 
